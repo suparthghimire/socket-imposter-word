@@ -1,0 +1,24 @@
+{
+  "name": "ts-template",
+  "version": "1.0.0",
+  "description": "A template that generates boilerplate to build ts with tsup and uses pnpm as package manager",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsup --watch --onSuccess \"pnpm start\"",
+    "type-check": "tsc --noEmit -p .",
+    "build-only": "tsup",
+    "build": "pnpm type-check && pnpm build-only",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^20.12.7",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@codedipper/random-code": "^3.1.0",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
